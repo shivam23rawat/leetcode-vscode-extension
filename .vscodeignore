@@ -1,0 +1,18 @@
+# Exclude source and dev files from VSIX package
+.git/**
+.github/**
+.vscode/**
+test/**
+src/**
+**/*.map
+**/*.ts
+tsconfig.json
+webpack.config.js
+package-lock.json
+node_modules/**/.bin/**
+node_modules/**/test/**
+node_modules/**/docs/**
+node_modules/**/examples/**
+**/*.md
+.DS_Store
+Thumbs.db

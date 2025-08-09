@@ -1,0 +1,14 @@
+node_modules/
+out/
+.vscode/
+.vs/
+*.vsix
+*.log
+*.tsbuildinfo
+coverage/
+dist/
+tmp/
+.DS_Store
+Thumbs.db
+.leetcode-runner/
+leetcode/
